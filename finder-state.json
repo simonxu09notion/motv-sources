@@ -4,18 +4,18 @@
   ],
   "managedUrls": [
     "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_recommended.json",
-    "https://0.wudaozhe.net/5/x4all.json",
     "https://9280.kstore.vip/aiwex.json",
     "https://github.com/gaotianliuyun/gao/raw/master/0826.json",
-    "http://肥猫.net/tv",
+    "https://github.com/anaer/Meow/raw/main/meow.json",
+    "https://github.com/gaotianliuyun/gao/raw/master/0825.json",
     "https://github.com/Dong-learn9/TVBox-zyjk/raw/main/tvbox2.json",
-    "https://github.com/anaer/Meow/raw/main/meow.json"
+    "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
   ],
-  "lastRun": "2026-11-01",
+  "lastRun": "2026-12-02",
   "lastCounts": {
     "kept": 8,
-    "added": 2,
-    "removed": 2,
+    "added": 3,
+    "removed": 3,
     "targetCount": 8,
     "removeNames": []
   },
